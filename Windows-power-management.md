@@ -25,11 +25,8 @@ All PnP compatible devices have a power state D0-D3:
 ### Power state mapping
 Device drivers are responsible for mapping system power states S0-S5 to device power states.
 
-Example power state mapping for a GPU:  
-![image](https://github.com/forderud/BatterySimulator/assets/2671400/86260364-7279-4e21-bf61-d2606973a316)
-
-.. and a monitor:  
-![image](https://github.com/forderud/BatterySimulator/assets/2671400/e007b05c-848a-4b48-9fa7-514006ea1615)
+Example power state mapping for a monitor:  
+![image](https://github.com/forderud/BatterySimulator/assets/2671400/7fb28cba-4833-4efa-b47c-e34f2dc26f8e)
 
 .. and a webcam:  
-![image](https://github.com/forderud/BatterySimulator/assets/2671400/cb794789-56ee-4b1a-aa2c-f2ed20a11fbe)
+![image](https://github.com/forderud/BatterySimulator/assets/2671400/610b94e3-edba-425b-a197-d7b65291f092)
