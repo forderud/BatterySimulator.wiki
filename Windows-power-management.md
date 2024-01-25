@@ -5,6 +5,8 @@
 * [Device Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-power-states)
 * [Device Low-Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-sleeping-states)
 
+![image](https://github.com/forderud/BatterySimulator/assets/2671400/148298d5-9a44-4df9-868d-c03d3bb0140f)  
+
 ### Power state mapping
 Device drivers are responsible for mapping system power states S0-S5 to device power states.
 
