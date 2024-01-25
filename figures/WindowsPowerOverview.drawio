@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" modified="2024-01-25T12:33:33.317Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" etag="l0QlHYlveg4mZoATH73W" version="23.0.1" type="device">
+<mxfile host="app.diagrams.net" modified="2024-01-25T12:53:01.896Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" etag="-G9bWC_q-EK_1hZXuz51" version="23.0.1" type="device">
   <diagram name="Page-1" id="xO5AeEOF5Z7rYveSN2cr">
     <mxGraphModel dx="963" dy="1138" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -107,8 +107,8 @@
         <mxCell id="4LmIkOGrsUS83vu6Od4f-11" value="Windows system power states:" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="40" y="390" width="190" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="4LmIkOGrsUS83vu6Od4f-12" value="Must return to working state first when transitioning between low-power mode." style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="100" y="660" width="190" height="30" as="geometry" />
+        <mxCell id="4LmIkOGrsUS83vu6Od4f-12" value="Does not include turning of the display after X minutes" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="650" width="300" height="30" as="geometry" />
         </mxCell>
         <mxCell id="4LmIkOGrsUS83vu6Od4f-13" value="Device power states:" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="490" y="370" width="190" height="30" as="geometry" />
