@@ -1,5 +1,13 @@
 ## System power states
-* [System Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-power-states)
+Windows power states:
+* Working (S0)
+* Sleep (S1-S3 or S0-low-power)
+* Hibernate (S4)
+* Shutdown (S5)
+
+Doc:
+* Driver: [System Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-power-states)
+* Win32: [System power states](https://learn.microsoft.com/en-us/windows/win32/power/system-power-states)
 
 ### Device power states
 * [Device Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-power-states)
