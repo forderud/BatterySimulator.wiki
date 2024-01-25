@@ -27,7 +27,9 @@ Device drivers are responsible for mapping system power states S0-S5 to device p
 
 Example power state mapping for a GPU:  
 ![image](https://github.com/forderud/BatterySimulator/assets/2671400/86260364-7279-4e21-bf61-d2606973a316)
+
 .. and a monitor:  
 ![image](https://github.com/forderud/BatterySimulator/assets/2671400/e007b05c-848a-4b48-9fa7-514006ea1615)
+
 .. and a webcam:  
 ![image](https://github.com/forderud/BatterySimulator/assets/2671400/cb794789-56ee-4b1a-aa2c-f2ed20a11fbe)
