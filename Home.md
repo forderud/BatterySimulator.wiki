@@ -12,7 +12,7 @@ Windows [Battery and charging](https://learn.microsoft.com/en-us/windows-hardwar
 ## Power configuration
 Use "Power Options" UI or [Powercfg](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options).
 
-## Device requirements
+## Device compatibility
 All relevant devices need to be plug-n-play compatible and power-management aware. The associated device driver need to provide the following:
 * Power state mapping between system power state (S0-S5) and device power state (D0-D3).
 * [Save and restore context](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-sleeping-states) state for the HW when transitioning between device power states.
