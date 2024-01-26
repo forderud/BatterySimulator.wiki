@@ -1,11 +1,10 @@
 ## System power states
-Windows power states:
-* Working (**S0**)
-* Sleep (**S1-S3** or **S0-low-power**)
-* Hibernate (**S4**)
-* Off (**S5**)
+Windows system power states:  
+![image](https://github.com/forderud/BatterySimulator/assets/2671400/45814ec3-68de-48d6-bdcb-dda010527eda)
 
 The computer _never_ transitions directly between states S1 and S4 since they require code execution that is not possible when the CPU is turned off (Windows Internals 7th ed. part 1, p.592). All transitions therefore goes through S0.
+
+Note that this figure does not cover device-specific power management, such as dimming the display or stopping the HDD after X minutes of inactivity.
 
 Doc:
 * Driver: [System Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-power-states)
