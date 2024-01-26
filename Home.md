@@ -5,7 +5,7 @@ Per-battery pack information:
 * Battery charge levels
 * AC vs. DC power status
 
-These are both provided by the battery miniclass driver. HW vendors can usually use 
+These are both provided by the [battery miniclass driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/battery/writing-battery-miniclass-drivers). HW vendors can usually use 
 
 ## Power configuration
 Use "Power Options" UI or [Powercfg](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options).
