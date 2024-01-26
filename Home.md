@@ -7,6 +7,8 @@ Per-battery pack information:
 
 These are both provided by the [battery miniclass driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/battery/writing-battery-miniclass-drivers). HW vendors using "standard" battery packs can usually use the in-built ACPI `cmbatt.sys` driver included in Windows. However, HW vendors relying on custom battery pack integration might also need to develop a custom miniclass driver.
 
+Windows [Battery and charging](https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/battery-and-charging) documentation.
+
 ## Power configuration
 Use "Power Options" UI or [Powercfg](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options).
 
