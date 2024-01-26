@@ -1,6 +1,6 @@
 ## System power states
 Windows system power states:  
-![image](https://github.com/forderud/BatterySimulator/assets/2671400/45814ec3-68de-48d6-bdcb-dda010527eda)
+![image](https://github.com/forderud/BatterySimulator/assets/2671400/b41144f3-ddbe-496f-8cb8-0f6696021f6d)
 
 The computer _never_ transitions directly between states S1 and S4 since they require code execution that is not possible when the CPU is turned off (Windows Internals 7th ed. part 1, p.592). All transitions therefore goes through S0.
 
