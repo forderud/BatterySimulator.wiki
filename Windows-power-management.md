@@ -5,6 +5,8 @@ Windows power states:
 * Hibernate (S4)
 * Off (S5)
 
+The computer _never_ transitions directly between states S1 and S4 since they require code execution that is not possible when the CPU is turned off (Windows Internals 7th ed. part 1, p.592). All transitions therefore goes through S0.
+
 Doc:
 * Driver: [System Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-power-states)
 * Win32: [System power states](https://learn.microsoft.com/en-us/windows/win32/power/system-power-states)
