@@ -15,4 +15,6 @@ Get-VMComport -VMName <VMName>
 
 Connect with WinDbg using COM named pipe `\\.\pipe\VMKernelDbg`
 
+
+### SimBatt driver debugging
 Break the debugger and type in the following to enable debug messages: `ed nt!Kd_IHVDRIVER_Mask 0xff`
