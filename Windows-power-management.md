@@ -9,6 +9,7 @@ Note that this figure does not cover device-specific power management, such as d
 Doc:
 * Driver: [System Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-power-states)
 * Win32: [System power states](https://learn.microsoft.com/en-us/windows/win32/power/system-power-states)
+* [System Sleeping States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-sleeping-states)
 
 ### Modern standby (S0 low-power)
 * HW: [What is Modern Standby](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/modern-standby)
