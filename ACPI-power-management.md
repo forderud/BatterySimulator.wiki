@@ -9,7 +9,7 @@ Note that this figure does not cover device-specific power management, such as d
 Doc:
 * Driver: [System Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-power-states)
 * Win32: [System power states](https://learn.microsoft.com/en-us/windows/win32/power/system-power-states)
-* [System Sleeping States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-sleeping-states) - mentions latency requirements
+* [System Sleeping States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-sleeping-states) - mentions system wakeup latency requirements
 
 ### Modern standby (S0 low-power)
 * HW: [What is Modern Standby](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/modern-standby)
@@ -20,6 +20,7 @@ Doc:
 ## Device power states
 * [Device Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-power-states)
 * [Device Low-Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-sleeping-states)
+* [ACPI Device Class Specifications](https://uefi.org/specs/ACPI/6.5/Apx_A_Device_Class_Specifications.html) - mentions HW wakeup latency requirements
 
 All PnP compatible devices have a power state D0-D3:  
 ![image](https://github.com/forderud/BatterySimulator/assets/2671400/148298d5-9a44-4df9-868d-c03d3bb0140f)  
