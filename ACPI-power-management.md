@@ -29,7 +29,7 @@ Docs:
 PnP compatible devices have power states D0-D3:  
 ![image](https://github.com/forderud/BatterySimulator/assets/2671400/148298d5-9a44-4df9-868d-c03d3bb0140f)  
 
-HW vendors need to expose which D0-D3 states are supported for a given device, as well as the respective wakeup latencies.
+HW vendors expose which of the D0-D3 states are supported for a given device, as well as the respective wakeup latencies.
 
 Docs:
 * [Device Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-power-states)
