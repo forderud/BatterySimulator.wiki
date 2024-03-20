@@ -40,7 +40,7 @@ Example power state mapping for a monitor:
 ![image](https://github.com/forderud/BatterySimulator/assets/2671400/4da0b88e-8b6a-4694-84c1-18897f25d804)
 
 ..and sound card:  
-![image](https://github.com/forderud/BatterySimulator/assets/2671400/a5fc3cf1-79bd-409a-8415-c284ce4e53e6)
+![image](https://github.com/forderud/BatterySimulator/assets/2671400/18454bd8-a139-49f3-96ee-7d3562fc51f0)
 
 ..and a USB hub:  
 ![image](https://github.com/forderud/BatterySimulator/assets/2671400/0b133632-a5d6-485f-ac7f-bab261862f1e)
