@@ -2,14 +2,13 @@
 
 
 ## System power states
-Windows system power states:  
+ACPI compliant operating systems like Windows implement system power states S0-S5:  
 ![image](https://github.com/forderud/BatterySimulator/assets/2671400/b41144f3-ddbe-496f-8cb8-0f6696021f6d)
 
-The S1 wakeup latency is <2 seconds, and increasingly more for S2-S4.
-
-The computer _never_ transitions directly between states S1 and S4 since they require code execution that is not possible when the CPU is turned off (Windows Internals 7th ed. part 1, p.592). All transitions therefore goes through S0.
-
-Note that this figure does not cover device-specific power management, such as dimming the display or stopping the HDD after X minutes of inactivity.
+Notes:
+* The wakeup latency should be <2 seconds from S1, and increasingly more for S2-S4.
+* The computer _never_ transitions directly between states S1 and S4 since they require code execution that is not possible when the CPU is turned off (Windows Internals 7th ed. part 1, p.592). All transitions therefore goes through S0.
+* This figure does not cover device-specific power management, such as dimming the display or stopping the HDD after X minutes of inactivity.
 
 Docs:
 * Driver: [System Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-power-states)
