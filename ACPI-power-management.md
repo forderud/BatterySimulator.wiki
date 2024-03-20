@@ -13,7 +13,9 @@ Doc:
 * Win32: [System power states](https://learn.microsoft.com/en-us/windows/win32/power/system-power-states)
 * [System Sleeping States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-sleeping-states) - mentions system wakeup latency requirements
 
-### Modern standby (S0 low-power)
+#### Modern standby (S0 low-power)
+Modern standby was introduced in Win10 to reduce wakeup latencies. Not sure how exactly it related to ACPI modes.
+
 * HW: [What is Modern Standby](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/modern-standby)
 * [Prepare software for modern standby](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/prepare-software-for-modern-standby)
 * [Prepare hardware for modern standby](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/prepare-hardware-for-modern-standby)
