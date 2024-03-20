@@ -11,7 +11,7 @@ The computer _never_ transitions directly between states S1 and S4 since they re
 
 Note that this figure does not cover device-specific power management, such as dimming the display or stopping the HDD after X minutes of inactivity.
 
-Doc:
+Docs:
 * Driver: [System Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-power-states)
 * Win32: [System power states](https://learn.microsoft.com/en-us/windows/win32/power/system-power-states)
 * [System Sleeping States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/system-sleeping-states) - mentions system wakeup latency requirements
@@ -19,18 +19,22 @@ Doc:
 #### Modern standby (S0 low-power)
 Modern standby was introduced in Win10 to reduce wakeup latencies. Not sure how exactly it related to ACPI modes.
 
+Docs:
 * HW: [What is Modern Standby](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/modern-standby)
 * [Prepare software for modern standby](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/prepare-software-for-modern-standby)
 * [Prepare hardware for modern standby](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/prepare-hardware-for-modern-standby)
 * [Modern Standby States](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/modern-standby-states)
 
 ## Device power states
+PnP compatible devices have power states D0-D3:  
+![image](https://github.com/forderud/BatterySimulator/assets/2671400/148298d5-9a44-4df9-868d-c03d3bb0140f)  
+
+HW vendors need to expose which D0-D3 states are supported for a given device, as well as the respective wakeup latencies.
+
+Docs:
 * [Device Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-power-states)
 * [Device Low-Power States](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-sleeping-states)
 * [ACPI Device Class Specifications](https://uefi.org/specs/ACPI/6.5/Apx_A_Device_Class_Specifications.html) - mentions HW wakeup latency requirements
-
-All PnP compatible devices have a power state D0-D3:  
-![image](https://github.com/forderud/BatterySimulator/assets/2671400/148298d5-9a44-4df9-868d-c03d3bb0140f)  
 
 ## Power state mapping
 **Device drivers** are responsible for mapping _system_ power states S0-S5 to associated _device_ power states.
