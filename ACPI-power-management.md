@@ -1,3 +1,6 @@
+[ACPI Specification 6.5](https://uefi.org/specs/ACPI/6.5/)
+
+
 ## System power states
 Windows system power states:  
 ![image](https://github.com/forderud/BatterySimulator/assets/2671400/b41144f3-ddbe-496f-8cb8-0f6696021f6d)
