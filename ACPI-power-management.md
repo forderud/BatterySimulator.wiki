@@ -35,3 +35,6 @@ Example power state mapping for a monitor:
 
 .. and a webcam:  
 ![image](https://github.com/forderud/BatterySimulator/assets/2671400/610b94e3-edba-425b-a197-d7b65291f092)
+
+..and a network card:  
+![image](https://github.com/forderud/BatterySimulator/assets/2671400/d01181c6-a786-4fde-beee-6c74db65b2c0)
