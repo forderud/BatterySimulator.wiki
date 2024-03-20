@@ -41,3 +41,6 @@ Example power state mapping for a monitor:
 
 ..and a USB hub:  
 ![image](https://github.com/forderud/BatterySimulator/assets/2671400/0b133632-a5d6-485f-ac7f-bab261862f1e)
+
+..and a USB device:  
+![image](https://github.com/forderud/BatterySimulator/assets/2671400/099fca1a-d6ba-482e-815e-551208a25a3b)
