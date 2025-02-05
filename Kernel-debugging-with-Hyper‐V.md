@@ -10,6 +10,7 @@ Get-VMComport -VMName <VMName>
 ```
 bcdedit /debug on
 bcdedit /dbgsettings serial debugport:1
+bcdedit /set testsigning on
 ```
 Then reboot.
 
