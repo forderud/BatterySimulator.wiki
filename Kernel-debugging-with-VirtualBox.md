@@ -1,0 +1,21 @@
+# Instructions
+
+## Configure VM while being powered off
+```
+set VM_NAME=Win10_22H2
+set PATH=%PATH%;C:\Program Files\Oracle\VirtualBox
+
+VBoxManage.exe showvminfo %VM_NAME%
+VBoxManage.exe modifyvm %VM_NAME% --paravirt-debug "enabled=1"
+```
+
+## VM configuration while running
+```
+bcdedit /dbgsettings net hostip:5.5.5.5 port:50000 key:1.2.3.4
+bcdedit /set debug on
+```
+
+## WinDBG connection from host
+![Image](https://github.com/user-attachments/assets/bbd1ae49-fc41-4422-aba3-a4fea6f684b4)
+
+
