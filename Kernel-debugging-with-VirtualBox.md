@@ -1,6 +1,7 @@
 # Instructions
 
 ## Configure VM while being powered off
+From a regular command prompt:
 ```
 set VM_NAME=Win10_22H2
 set PATH=%PATH%;C:\Program Files\Oracle\VirtualBox
@@ -10,6 +11,7 @@ VBoxManage.exe modifyvm %VM_NAME% --paravirt-debug "enabled=1"
 ```
 
 ## VM configuration while running
+From an admin command prompt within the VM:
 ```
 bcdedit /dbgsettings net hostip:5.5.5.5 port:50000 key:1.2.3.4
 bcdedit /set debug on
