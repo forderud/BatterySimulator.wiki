@@ -1,4 +1,5 @@
 # Instructions
+Retrieved from https://www.virtualbox.org/manual/topics/AdvancedTopics.html
 
 ## Configure VM while being powered off
 From a regular command prompt:
