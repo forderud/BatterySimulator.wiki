@@ -13,6 +13,7 @@ VBoxManage.exe modifyvm %VM_NAME% --paravirt-debug "enabled=1"
 ```
 bcdedit /dbgsettings net hostip:5.5.5.5 port:50000 key:1.2.3.4
 bcdedit /set debug on
+bcdedit /set testsigning on
 ```
 
 ## WinDBG connection from host
