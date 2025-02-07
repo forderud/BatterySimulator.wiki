@@ -10,6 +10,7 @@ set PATH=%PATH%;C:\Program Files\Oracle\VirtualBox
 VBoxManage.exe showvminfo %VM_NAME%
 VBoxManage.exe modifyvm %VM_NAME% --paravirt-debug "enabled=1"
 ```
+Then reboot.
 
 ## VM configuration while running
 From an admin command prompt within the VM:
