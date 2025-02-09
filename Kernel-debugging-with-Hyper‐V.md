@@ -19,4 +19,7 @@ Connect with WinDbg using COM named pipe `\\.\pipe\VMKernelDbg`
 
 
 ### SimBatt driver debugging
-Break the debugger and type in the following to enable debug messages: `ed nt!Kd_IHVDRIVER_Mask 0xff`
+Break execution and send the following command to enable display of debug messages: **kd>**
+```
+ed nt!Kd_IHVDRIVER_Mask 0xff
+```
