@@ -1,3 +1,5 @@
+**RECOMMENDATION**: It's usually preferable to use VirtualBox for driver testing, since it supports USB device forwarding from the host.
+
 [Setting Up Kernel-Mode Debugging of a Virtual Machine Manually using a Virtual COM Port](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/attaching-to-a-virtual-machine--kernel-mode-)
 
 ## Preparation on _host_ machine
