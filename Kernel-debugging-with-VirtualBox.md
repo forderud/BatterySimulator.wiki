@@ -25,13 +25,12 @@ bcdedit /set testsigning on
 
 
 ### Enable driver debug logging
-
 Either, break WinDBG execution and send the following command to enable display of debug messages: **kd>**
 ```
 ed nt!Kd_IHVDRIVER_Mask 0xff
 ```
 
-Or, merge the following `IHVDRIVER-debugging.reg` file:
+Or, merge the following `IHVDRIVER-debugging.reg` file on the target machine:
 ```
 Windows Registry Editor Version 5.00
 
