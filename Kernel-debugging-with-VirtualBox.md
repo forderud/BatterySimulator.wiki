@@ -24,8 +24,17 @@ bcdedit /set testsigning on
 ![Image](https://github.com/user-attachments/assets/bbd1ae49-fc41-4422-aba3-a4fea6f684b4)
 
 
-### SimBatt driver debugging
-Break execution and send the following command to enable display of debug messages: **kd>**
+### Enable driver debug logging
+
+Either, break WinDBG execution and send the following command to enable display of debug messages: **kd>**
 ```
 ed nt!Kd_IHVDRIVER_Mask 0xff
+```
+
+Or, merge the following `IHVDRIVER-debugging.reg` file:
+```
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Debug Print Filter]
+"IHVDRIVER"=dword:ffffffff
 ```
