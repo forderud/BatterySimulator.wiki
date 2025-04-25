@@ -1,1 +1,0 @@
-Moved to https://github.com/forderud/IntelliMouseDriver/wiki/Kernel-debugging-with-Hyper%E2%80%90V
