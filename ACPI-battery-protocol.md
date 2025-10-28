@@ -27,7 +27,7 @@ Package {
 }
 ```
 
-Source: UEFI ACPI [10.2.2.3. _BIX (Battery Information Extended)](https://uefi.org/specs/ACPI/6.6/10_Power_Source_and_Power_Meter_Devices.html#bix-battery-information-extended) specification.
+Source: UEFI ACPI [10. Power Source and Power Meter Devices](https://uefi.org/specs/ACPI/6.6/10_Power_Source_and_Power_Meter_Devices.html#bix-battery-information-extended) specification.
 
 ## Battery Status (`_BST`)
 The present battery status. Whenever the Battery State value changes, the system will generate an SCI to notify the OS.
@@ -41,7 +41,7 @@ Package {
 }
 ```
 
-Source: UEFI ACPI [10.2.2.3. _BIX (Battery Information Extended)](https://uefi.org/specs/ACPI/6.6/10_Power_Source_and_Power_Meter_Devices.html#bst-battery-status) specification.
+Source: UEFI ACPI [10. Power Source and Power Meter Devices](https://uefi.org/specs/ACPI/6.6/10_Power_Source_and_Power_Meter_Devices.html#bst-battery-status) specification.
 
 
 ## Other links
