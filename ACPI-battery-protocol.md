@@ -43,7 +43,7 @@ Package {
 Source: UEFI ACPI [10. Power Source and Power Meter Devices](https://uefi.org/specs/ACPI/6.6/10_Power_Source_and_Power_Meter_Devices.html#bst-battery-status) specification.
 
 
-## Other links
+## Operating system integration links
 * Microsoft [ACPI battery and power subsystem firmware implementation](https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/acpi-battery-and-power-subsystem-firmware-implementation) - refers to `_BIX` and `_BST`
-
+* TODO: Linux doc?
 
