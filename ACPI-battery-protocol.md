@@ -29,6 +29,20 @@ Package {
 
 Source: UEFI ACPI [10.2.2.3. _BIX (Battery Information Extended)](https://uefi.org/specs/ACPI/6.6/10_Power_Source_and_Power_Meter_Devices.html#bix-battery-information-extended) specification.
 
+## Battery Status (`_BST`)
+The present battery status. Whenever the Battery State value changes, the system will generate an SCI to notify the OS.
+
+```
+Package {
+   Battery State               // Integer (DWORD)
+   Battery Present Rate        // Integer (DWORD)
+   Battery Remaining Capacity  // Integer (DWORD)
+   Battery Present Voltage     // Integer (DWORD)
+}
+```
+
+Source: UEFI ACPI [10.2.2.3. _BIX (Battery Information Extended)](https://uefi.org/specs/ACPI/6.6/10_Power_Source_and_Power_Meter_Devices.html#bst-battery-status) specification.
+
 
 ## Other links
 * Microsoft [ACPI battery and power subsystem firmware implementation](https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/acpi-battery-and-power-subsystem-firmware-implementation) - covers Battery Information Extended (_BIX) method
