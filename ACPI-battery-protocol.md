@@ -1,4 +1,4 @@
-# Battery Information Extended (`_BIX`)
+## Battery Information Extended (`_BIX`)
 This information remains constant until the battery is changed.
 ```
 Package {
@@ -30,8 +30,7 @@ Package {
 Source: UEFI ACPI [10.2.2.3. _BIX (Battery Information Extended)](https://uefi.org/specs/ACPI/6.6/10_Power_Source_and_Power_Meter_Devices.html#bix-battery-information-extended) specification.
 
 
-## Links
+## Other links
 * Microsoft [ACPI battery and power subsystem firmware implementation](https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/acpi-battery-and-power-subsystem-firmware-implementation) - covers Battery Information Extended (_BIX) method
-* ACPI [Power Source and Power Meter Devices](https://uefi.org/specs/ACPI/6.6/10_Power_Source_and_Power_Meter_Devices.html) - specifies `_BIX` packages
 
 
