@@ -44,6 +44,7 @@ Source: UEFI ACPI [10. Power Source and Power Meter Devices](https://uefi.org/sp
 
 
 ## Operating system integration links
+* Microsoft [Battery and charging](https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/battery-and-charging)
 * Microsoft [ACPI battery and power subsystem firmware implementation](https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/acpi-battery-and-power-subsystem-firmware-implementation) - refers to `_BIX` and `_BST`
 * TODO: Linux doc?
 
