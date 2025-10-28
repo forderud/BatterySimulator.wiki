@@ -45,6 +45,6 @@ Source: UEFI ACPI [10.2.2.3. _BIX (Battery Information Extended)](https://uefi.o
 
 
 ## Other links
-* Microsoft [ACPI battery and power subsystem firmware implementation](https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/acpi-battery-and-power-subsystem-firmware-implementation) - covers Battery Information Extended (_BIX) method
+* Microsoft [ACPI battery and power subsystem firmware implementation](https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/acpi-battery-and-power-subsystem-firmware-implementation) - refers to `_BIX` and `_BST`
 
 
